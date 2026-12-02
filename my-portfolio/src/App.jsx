@@ -94,6 +94,7 @@ function Hero() {
     "Full Stack Developer",
     "MERN Stack Developer",
     "Software Developer",
+    "Software Engineer",
     "Frontend Developer",
     "Backend Developer",
     "Web Developer",
