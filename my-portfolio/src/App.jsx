@@ -264,7 +264,7 @@ function Experience() {
               layers.
             </li>
             <li>Used Git and GitHub for version control and team collaboration.</li>
-                        <li>
+            <li>
               Used Jira for task tracking and Slack for team communication.
             </li>
           </ul>
