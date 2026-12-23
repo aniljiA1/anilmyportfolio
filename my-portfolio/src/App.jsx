@@ -269,6 +269,15 @@ function Experience() {
               Created clean, responsive, and modern user interfaces with
               React.js and Tailwind CSS.
             </li>
+            <li>
+              Built reusable React components to keep the UI consistent and
+              easier to maintain.
+            </li>
+            <li>
+              Integrated REST APIs and handled loading and error states on the
+              frontend.
+            </li>
+            <li>Implemented JWT-based authentication to secure user access.</li>
           </ul>
         </div>
         <div className="bg-gray-900 p-6 rounded-xl">
