@@ -238,14 +238,44 @@ function About() {
 
 function Experience() {
   return (
-    <section className="py-24 max-w-5xl mx-auto px-6">
+        <section className="py-24 max-w-5xl mx-auto px-6">
       <h3 className="text-3xl font-bold mb-6">Experience</h3>
       <div className="space-y-6">
+        <div className="bg-gray-900 p-6 rounded-xl">
+          <h4 className="text-xl font-semibold">Software Engineer</h4>
+          <p className="text-gray-400">
+            Mayking Technology Pvt Ltd · Jul ’26 – Present
+          </p>
+          <ul className="list-disc list-inside text-gray-400 mt-3 space-y-2">
+            <li>
+              Developed full-stack web applications, covering both frontend and
+              backend.
+            </li>
+            <li>
+              Built JSON-based workflows and handled database migration, working
+              hands-on with MongoDB.
+            </li>
+          </ul>
+        </div>
+        <div className="bg-gray-900 p-6 rounded-xl">
+          <h4 className="text-xl font-semibold">Software Developer</h4>
+          <p className="text-gray-400">Codetalentx · May ’25 – Mar ’26</p>
+          <ul className="list-disc list-inside text-gray-400 mt-3 space-y-2">
+            <li>
+              Worked on full-stack web applications, handling both frontend and
+              backend development.
+            </li>
+            <li>
+              Created clean, responsive, and modern user interfaces with
+              React.js and Tailwind CSS.
+            </li>
+          </ul>
+        </div>
         <div className="bg-gray-900 p-6 rounded-xl">
           <h4 className="text-xl font-semibold">
             MERN Stack Developer (Intern)
           </h4>
-          <p className="text-gray-400">NCA IT Solution · 3 Month</p>
+          <p className="text-gray-400">NCA IT Solution · Jan ’25 – Mar ’25</p>
           <p className="text-gray-400">Noida sec-62</p>
           <ul className="list-disc list-inside text-gray-400 mt-3 space-y-2">
             <li>
@@ -263,16 +293,6 @@ function Experience() {
               workflows.
             </li>
           </ul>
-          <div className="mt-4">
-            <a
-              href="https://drive.google.com/file/d/1X-0pBgAOnCkhyZza0UcljARh35oI8GwW/view?usp=sharing"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 text-indigo-400 hover:underline"
-            >
-              📄 View Experience Certificate (PDF)
-            </a>
-          </div>
         </div>
         <div className="bg-gray-900 p-6 rounded-xl">
           <h4 className="text-xl font-semibold">
@@ -293,16 +313,6 @@ function Experience() {
               Quality Control, Electronics Manufacturing
             </li>
           </ul>
-          <div className="mt-4">
-            <a
-              href="https://drive.google.com/file/d/1YGcM3e4DPMNtu1_M5UVfxR5-_k2mtV80/view?usp=sharing"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-2 text-indigo-400 hover:underline"
-            >
-              📄 View Experience Certificate (PDF)
-            </a>
-          </div>
         </div>
       </div>
     </section>
