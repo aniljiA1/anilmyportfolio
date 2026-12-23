@@ -255,6 +255,15 @@ function Experience() {
               Built JSON-based workflows and handled database migration, working
               hands-on with MongoDB.
             </li>
+            <li>
+              Designed and integrated REST APIs to connect frontend interfaces
+              with backend services.
+            </li>
+            <li>
+              Debugged and resolved issues across frontend, backend and database
+              layers.
+            </li>
+            <li>Used Git and GitHub for version control and team collaboration.</li>
           </ul>
         </div>
         <div className="bg-gray-900 p-6 rounded-xl">
