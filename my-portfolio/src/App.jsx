@@ -437,6 +437,8 @@ import {
   FaDatabase,
   FaBootstrap,
   FaPhp,
+  FaJira,
+  FaSlack,
 } from "react-icons/fa";
 import {
   SiTailwindcss,
@@ -480,6 +482,8 @@ function Skills() {
     { name: "Laravel", icon: <SiLaravel className="text-red-500" /> },
     { name: "JSON", icon: <SiJson className="text-yellow-300" /> },
     { name: "ChatGPT", icon: <SiOpenai className="text-emerald-400" /> },
+    { name: "Jira", icon: <FaJira className="text-blue-500" /> },
+    { name: "Slack", icon: <FaSlack className="text-pink-400" /> },
   ];
 
   return (
